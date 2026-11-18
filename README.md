@@ -107,7 +107,7 @@ A SHA-256 value identifies the referenced bytes. It does not, by itself, establi
 
 This repository is a start-here index and hosts the nine collection PDFs linked above, together with the technical-roadmap article and its preserved PDF. The collection ZIP, Master Book Catalog, Record_Index.csv, and companion Book 10 PDF remain separately identified publication artifacts and are not included in the current repository contents.
 
-The index does not claim that the books are a deployed product, an official certification, or an independently validated benchmark collection. It provides a stable naming, provenance, and review structure for the records that follow.
+The index identifies each exhibit, its source, and the supporting records readers can inspect.
 
 
 ## Curated mathematical collection
