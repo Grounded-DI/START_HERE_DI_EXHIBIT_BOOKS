@@ -114,6 +114,8 @@ The index identifies each exhibit, its source, and the supporting records reader
 
 The Book 5 MathWise / Erdos record is used as the discovery spine for [MathWise Deterministic Replay Certificates](https://github.com/Grounded-DI/MathWise-Deterministic-Replay-Certificates/tree/main/book-5-mathwise-erdos-record). This repository remains canonical for the exhibit-book PDF.
 
+**MathWise Book 5 public evidence companion.** Browse the mathematical research registry, supporting evidence index, conductor and obstruction tables, and verification boundaries in the [canonical MathWise release](https://github.com/Grounded-DI/MathWise/releases/tag/mathwise-book5-evidence-2026-11-24).
+
 ## Two deterministic-control demos — October 20, 2026
 
 The complete text of the supplied 14-page book is preserved in the [companion text record](./Grounded_DI_Two_Deterministic_Control_Demos_Book_2026-10-21.md).
